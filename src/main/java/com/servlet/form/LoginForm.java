@@ -52,7 +52,7 @@ public class LoginForm extends HttpServlet{
 									rd.include(req, resp);
 			}else {
 				
-				pw.print("<h2> Credentials mismatched, Please provide correct details to login.</h2>");
+				pw.print("<h2> Credentials mismatched, Please provide correct credentials/details to login.</h2>");
 				RequestDispatcher rd = req.getRequestDispatcher("/login.jsp");
 									rd.include(req, resp);
 				
